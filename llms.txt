@@ -1,0 +1,11 @@
+# Hackintosh USB Map Check
+
+> Checks a Hackintosh USB map for the 15-port limit, port numbers used twice, wrong connector types, a wrong port count, and a map made for another Mac model.
+
+- README.md
+- tool.py
+- usbmap.py
+- test_tool.py
+
+Limits: It reads the map, not the PC. It cannot know whether port 3 really is the left front socket.
+It reads the files you name and writes only the outputs you ask for. It uses no network.
